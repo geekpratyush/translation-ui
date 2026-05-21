@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.010.001.06">
+    <FIDrctDbt>
+        <GrpHdr>
+            <MsgId>MSG-pacs010-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T14:00:00.000</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>BANKFRPPXXX</BICFI>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <DrctDbtTxInf>
+            <PmtId>
+                <InstrId>INSTR-pacs010-001</InstrId>
+                <EndToEndId>E2E-pacs010-001</EndToEndId>
+                <TxId>TX-pacs010-001</TxId>
+            </PmtId>
+            <IntrBkSttlmAmt Ccy="EUR">1000000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2026-05-21</IntrBkSttlmDt>
+            <Dbtr>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </Dbtr>
+            <Cdtr>
+                <FinInstnId>
+                    <BICFI>BANKFRPPXXX</BICFI>
+                </FinInstnId>
+            </Cdtr>
+        </DrctDbtTxInf>
+    </FIDrctDbt>
+</Document>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.025.001.09">
+    <Rct>
+        <MsgHdr>
+            <MsgId>MSG-MT900-001</MsgId>
+        </MsgHdr>
+        <RctDtls>
+            <OrgnlMsgId>
+                <MsgId>MSG-PACS009-001</MsgId>
+            </OrgnlMsgId>
+        </RctDtls>
+    </Rct>
+</Document>

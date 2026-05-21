@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.056.001.12">
+    <FIToFIPmtCxlReq>
+        <Assgnmt>
+            <Id>MSG-MT192-CXL-001</Id>
+            <Assgnr>
+                <Pty>
+                    <Nm>ASSIGNOR</Nm>
+                </Pty>
+            </Assgnr>
+            <Assgne>
+                <Pty>
+                    <Nm>ASSIGNEE</Nm>
+                </Pty>
+            </Assgne>
+            <CreDtTm>2026-05-21T20:40:56.74479821+05:30</CreDtTm>
+        </Assgnmt>
+        <Undrlyg>
+            <TxInf>
+                <CxlId>MSG-MT192-CXL-001</CxlId>
+                <OrgnlTxId>TX-PACS008-001</OrgnlTxId>
+            </TxInf>
+        </Undrlyg>
+    </FIToFIPmtCxlReq>
+</Document>

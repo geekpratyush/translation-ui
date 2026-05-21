@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.13">
+    <CstmrCdtTrfInitn>
+        <GrpHdr>
+            <MsgId>MSG-PAIN001-20260521-001-TRUNC</MsgId>
+        </GrpHdr>
+        <PmtInf>
+            <PmtInfId>PMT-INF-001-TRUNC</PmtInfId>
+        </PmtInf>
+    </CstmrCdtTrfInitn>
+</Document>

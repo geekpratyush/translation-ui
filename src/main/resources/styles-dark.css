@@ -1,0 +1,64 @@
+/* 
+ * Custom Styles for RichTextFX CodeArea and specific UI layouts (Dark Theme)
+ * Note: Core UI components (Buttons, Tabs, SplitPanes) are styled by AtlantaFX via Java code.
+ */
+
+.sidebar-container { -fx-padding: 10px; }
+.console-header { -fx-padding: 6px 12px; -fx-spacing: 10px; -fx-alignment: center-left; }
+.status-bar-container { -fx-padding: 10px 20px; }
+
+/* Code Editor Area (Dark Theme) */
+.code-area {
+    -fx-background-color: #1e1e1e;
+    -fx-font-family: 'Consolas', 'Courier New', monospace;
+    -fx-font-size: 13px;
+    -fx-padding: 0 10px 0 0;
+}
+.code-area .text { -fx-fill: #d4d4d4; }
+.code-area .caret { -fx-stroke: #aeafad; -fx-stroke-width: 2px; }
+.code-area .paragraph-box:has(.caret) { -fx-background-color: #282828; }
+.code-area .selection { -fx-fill: #264f78; }
+
+.paragraph-box { -fx-background-color: #1e1e1e; }
+.virtualized-scroll-pane { -fx-background-color: #1e1e1e; }
+.paragraph-graphic { -fx-background-color: #1e1e1e; -fx-border-width: 0 1px 0 0; -fx-border-color: #333333; }
+.lineno {
+    -fx-background-color: #1e1e1e;
+    -fx-text-fill: #858585;
+    -fx-padding: 0 12px 0 12px;
+    -fx-font-family: 'Consolas', 'Courier New', monospace;
+    -fx-font-size: 12px;
+    -fx-alignment: center-right;
+}
+
+/* Syntax Highlighting */
+.code-area .xml-element { -fx-fill: #569cd6; }
+.code-area .xml-attrname { -fx-fill: #9cdcfe; }
+.code-area .xml-attrval { -fx-fill: #ce9178; }
+.code-area .xml-comment { -fx-fill: #6a9955; -fx-font-style: italic; }
+.code-area .xml-tagend { -fx-fill: #808080; }
+.code-area .xml-declaration { -fx-fill: #569cd6; }
+
+.code-area .mt-block { -fx-fill: #dcdcaa; -fx-font-weight: bold; }
+.code-area .mt-blockend { -fx-fill: #dcdcaa; -fx-font-weight: bold; }
+.code-area .mt-subblock { -fx-fill: #4ec9b0; -fx-font-weight: bold; }
+.code-area .mt-field { -fx-fill: #9cdcfe; -fx-font-weight: bold; }
+.code-area .mt-value { -fx-fill: #ce9178; }
+.code-area .mt-trailer { -fx-fill: #c586c0; -fx-font-weight: bold; }
+
+.console-output { -fx-background-color: #1e1e1e; -fx-text-fill: #d4d4d4; -fx-font-family: 'Consolas', monospace; -fx-font-size: 12px; -fx-padding: 0 10px 0 0; }
+.console-output .content { -fx-background-color: #1e1e1e; }
+
+/* UI Fixes */
+.studio-tab-pane > .tab-header-area {
+    -fx-max-height: 0;
+    -fx-min-height: 0;
+    -fx-pref-height: 0;
+    -fx-padding: 0;
+    -fx-opacity: 0;
+    -fx-visible: false;
+}
+
+.top-accordion .titled-pane > .title {
+    -fx-font-size: 11px;
+}

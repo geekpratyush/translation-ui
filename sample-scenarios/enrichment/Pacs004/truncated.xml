@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.004.001.15">
+    <PmtRtr>
+        <GrpHdr>
+            <MsgId>MSG-pacs004-20260521-001-TRUNC</MsgId>
+        </GrpHdr>
+        <TxInf>
+            <RtrRsnInf>
+                <AddtlInf>Insufficient funds</AddtlInf>
+            </RtrRsnInf>
+        </TxInf>
+    </PmtRtr>
+</Document>

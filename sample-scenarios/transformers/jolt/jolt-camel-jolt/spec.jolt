@@ -1,0 +1,10 @@
+[
+  {
+    "operation": "shift",
+    "spec": {
+      "id": "ref",
+      "clientName": "customer",
+      "amount": "payment.value"
+    }
+  }
+]

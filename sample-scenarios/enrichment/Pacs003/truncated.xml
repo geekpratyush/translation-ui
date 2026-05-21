@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.003.001.12">
+    <FIToFICstmrDrctDbt>
+        <GrpHdr>
+            <MsgId>MSG-MT104-001</MsgId>
+            <CreDtTm>2026-05-21T20:42:17.183698772+05:30</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>INDA</SttlmMtd>
+            </SttlmInf>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>BANKFRPPXXX</BICFI>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <DrctDbtTxInf>
+            <PmtId>
+                <InstrId>MSG-MT104-001</InstrId>
+                <EndToEndId>TX-pacs003-001</EndToEndId>
+                <TxId>MSG-MT104-001</TxId>
+            </PmtId>
+            <IntrBkSttlmAmt Ccy="EUR">2500.00</IntrBkSttlmAmt>
+            <ChrgBr>SHAR</ChrgBr>
+            <Cdtr>
+                <Nm>CREDITOR NAME</Nm>
+            </Cdtr>
+            <CdtrAgt>
+                <FinInstnId>
+                    <BICFI>BANKUS33XXX</BICFI>
+                </FinInstnId>
+            </CdtrAgt>
+            <Dbtr>
+                <Nm>DEBTOR NAME</Nm>
+            </Dbtr>
+            <DbtrAcct>
+                <Id>
+                    <Othr>
+                        <Id>NOTPROVIDED</Id>
+                    </Othr>
+                </Id>
+            </DbtrAcct>
+            <DbtrAgt>
+                <FinInstnId>
+                    <BICFI>BANKUS33XXX</BICFI>
+                </FinInstnId>
+            </DbtrAgt>
+        </DrctDbtTxInf>
+    </FIToFICstmrDrctDbt>
+</Document>

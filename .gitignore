@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+bin/
+out/
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+*.log
+hs_err_pid*
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Application specific
+.fuel-station.properties

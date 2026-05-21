@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>PACS-ORIG-20260521</MsgId>
+      <CreDtTm>2026-05-21T08:00:00Z</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <SttlmInf><SttlmMtd>CLRG</SttlmMtd></SttlmInf>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>E2E-ENRICH-001</EndToEndId>
+        <UETR>c1d2e3f4-aaaa-bbbb-cccc-d5e6f7a8b9c0</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">75000.00</IntrBkSttlmAmt>
+      <Dbtr><Nm>ACME INDUSTRIES GMBH</Nm></Dbtr>
+      <DbtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></DbtrAcct>
+      <DbtrAgt><FinInstnId><BICFI>DEUTDEDDFXX</BICFI></FinInstnId></DbtrAgt>
+      <CdtrAgt><FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId></CdtrAgt>
+      <Cdtr><Nm>GLOBAL PARTNERS LTD</Nm></Cdtr>
+      <CdtrAcct><Id><IBAN>GB29BARC20201599887766</IBAN></Id></CdtrAcct>
+      <RmtInf><Ustrd>INV-2026-00512 FULL PAYMENT</Ustrd></RmtInf>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

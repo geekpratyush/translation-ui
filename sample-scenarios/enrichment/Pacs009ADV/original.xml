@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.13">
+    <FICdtTrf>
+        <GrpHdr>
+            <MsgId>MSG-PACS009ADV-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T18:00:00Z</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>INDA</SttlmMtd>
+            </SttlmInf>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>INSTR-ADV-001</InstrId>
+                <EndToEndId>E2E-ADV-001</EndToEndId>
+                <TxId>TX-ADV-001</TxId>
+            </PmtId>
+            <PmtTpInf>
+                <SvcLvl>
+                    <Cd>ADV</Cd>
+                </SvcLvl>
+            </PmtTpInf>
+            <IntrBkSttlmAmt Ccy="EUR">100000.00</IntrBkSttlmAmt>
+            <Dbtr>
+                <FinInstnId><BICFI>BANKGB2LXXX</BICFI></FinInstnId>
+            </Dbtr>
+            <Cdtr>
+                <FinInstnId><BICFI>BANKFRPPXXX</BICFI></FinInstnId>
+            </Cdtr>
+        </CdtTrfTxInf>
+    </FICdtTrf>
+</Document>

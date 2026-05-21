@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<payment>
+    <id>PMT-1001</id>
+    <amount>2500.00</amount>
+    <currency>USD</currency>
+</payment>

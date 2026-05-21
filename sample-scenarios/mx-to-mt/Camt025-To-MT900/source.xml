@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.025.001.09">
+    <Rct>
+        <MsgHdr>
+            <MsgId>MSG-CAMT025-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T17:00:00Z</CreDtTm>
+        </MsgHdr>
+        <RctDtls>
+            <OrgnlMsgId>
+                <MsgId>MSG-PACS009-001</MsgId>
+            </OrgnlMsgId>
+        </RctDtls>
+    </Rct>
+</Document>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.002.001.15">
+    <CstmrPmtStsRpt>
+        <GrpHdr>
+            <MsgId>MSG-MT199-002</MsgId>
+            <CreDtTm>2026-05-21T20:48:59.815999116+05:30</CreDtTm>
+            <InitgPty>
+                <Nm>REPORTING BANK</Nm>
+            </InitgPty>
+        </GrpHdr>
+        <OrgnlGrpInfAndSts>
+            <OrgnlMsgId>MSG-PAIN001-20260521-001</OrgnlMsgId>
+            <OrgnlMsgNmId>pain.001.001.13</OrgnlMsgNmId>
+            <GrpSts>ACTC</GrpSts>
+        </OrgnlGrpInfAndSts>
+    </CstmrPmtStsRpt>
+</Document>

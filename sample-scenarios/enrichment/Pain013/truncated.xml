@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.013.001.12">
+    <CdtrPmtActvtnReq>
+        <GrpHdr>
+            <MsgId>MSG-ACTV-001</MsgId>
+            <CreDtTm>2026-05-21T20:49:31.442848115+05:30</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <InitgPty>
+                <Nm>INITIATING PARTY</Nm>
+            </InitgPty>
+        </GrpHdr>
+        <PmtInf>
+            <PmtInfId>MSG-ACTV-001</PmtInfId>
+            <PmtMtd>TRF</PmtMtd>
+            <Dbtr>
+                <Nm>DEBTOR NAME</Nm>
+            </Dbtr>
+            <DbtrAcct>
+                <Id>
+                    <Othr>
+                        <Id>NOTPROVIDED</Id>
+                    </Othr>
+                </Id>
+            </DbtrAcct>
+            <DbtrAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </DbtrAgt>
+            <CdtTrfTx>
+                <PmtId>
+                    <InstrId>MSG-ACTV-001</InstrId>
+                    <EndToEndId>NOTPROVIDED</EndToEndId>
+                </PmtId>
+                <Amt>
+                    <InstdAmt Ccy="EUR">5000.00</InstdAmt>
+                </Amt>
+                <CdtrAgt>
+                    <FinInstnId>
+                        <BICFI>BANKUS33XXX</BICFI>
+                    </FinInstnId>
+                </CdtrAgt>
+                <Cdtr>
+                    <Nm>CREDITOR CORPORATION SA</Nm>
+                </Cdtr>
+            </CdtTrfTx>
+        </PmtInf>
+    </CdtrPmtActvtnReq>
+</Document>

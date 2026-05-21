@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.052.001.14">
+    <BkToCstmrAcctRpt>
+        <GrpHdr>
+            <MsgId>MSG-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T21:00:00Z</CreDtTm>
+        </GrpHdr>
+        <Rpt>
+            <Id>REPORT-001</Id>
+            <CreDtTm>2026-05-21T21:00:00Z</CreDtTm>
+            <Acct>
+                <Id>
+                    <IBAN>CH1234567890123456789</IBAN>
+                </Id>
+                <Ccy>EUR</Ccy>
+            </Acct>
+            <!-- Cash Balance -->
+            <Bal>
+                <Tp>
+                    <CdOrPrtry>
+                        <Cd>OPAV</Cd> <!-- Opening Available -->
+                    </CdOrPrtry>
+                </Tp>
+                <Amt Ccy="EUR">15000.00</Amt>
+                <CdtDbtInd>CRDT</CdtDbtInd>
+                <Dt>
+                    <DtTm>2026-05-21T09:00:00Z</DtTm>
+                </Dt>
+            </Bal>
+            <!-- Report Entry -->
+            <Ntry>
+                <NtryRef>ENTRY-1001</NtryRef>
+                <Amt Ccy="EUR">1250.50</Amt>
+                <CdtDbtInd>CRDT</CdtDbtInd>
+                <Sts>
+                    <Cd>BOOK</Cd>
+                </Sts>
+                <BkTxCd>
+                    <Domn>
+                        <Cd>PMNT</Cd>
+                        <Fmly>
+                            <Cd>RTRF</Cd>
+                            <SubFmlyCd>OWNE</SubFmlyCd>
+                        </Fmly>
+                    </Domn>
+                </BkTxCd>
+            </Ntry>
+        </Rpt>
+    </BkToCstmrAcctRpt>
+</Document>

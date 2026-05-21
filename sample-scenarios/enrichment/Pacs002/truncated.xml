@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.002.001.16">
+    <FIToFIPmtStsRpt>
+        <GrpHdr>
+            <MsgId>MSG-pacs002-20260521-001-TRUNC</MsgId>
+        </GrpHdr>
+        <OrgnlGrpInfAndSts>
+            <GrpSts>RJCT</GrpSts>
+        </OrgnlGrpInfAndSts>
+    </FIToFIPmtStsRpt>
+</Document>

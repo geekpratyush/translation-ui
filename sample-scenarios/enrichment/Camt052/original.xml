@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.052.001.14">
+    <BkToCstmrAcctRpt>
+        <GrpHdr>
+            <MsgId>MSG-CAMT052-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T11:00:00Z</CreDtTm>
+        </GrpHdr>
+        <Rpt>
+            <Id>RPT-20260521-001</Id>
+            <CreDtTm>2026-05-21T11:00:00Z</CreDtTm>
+            <Acct>
+                <Id>
+                    <IBAN>GB29NWBK60161331926819</IBAN>
+                </Id>
+            </Acct>
+            <Bal>
+                <Tp>
+                    <CdOrPrtry>
+                        <Cd>ITAV</Cd>
+                    </CdOrPrtry>
+                </Tp>
+                <Amt Ccy="GBP">1200.00</Amt>
+                <CdtDbtInd>CRDT</CdtDbtInd>
+                <Dt>
+                    <Dt>2026-05-21</Dt>
+                </Dt>
+            </Bal>
+        </Rpt>
+    </BkToCstmrAcctRpt>
+</Document>

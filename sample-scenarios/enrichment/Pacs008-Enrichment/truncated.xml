@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>PACS-TRUNC-889900</MsgId>
+      <CreDtTm>2026-05-21T08:00:00Z</CreDtTm>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>E2E-ENRICH-8899</EndToEndId>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">45000.00</IntrBkSttlmAmt>
+      <Dbtr><Nm>ACME MANUFACTURING</Nm></Dbtr>
+      <Cdtr><Nm>VELOCITY SUPPLIERS</Nm></Cdtr>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

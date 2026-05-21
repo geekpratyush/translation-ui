@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.13">
+    <FICdtTrf>
+        <GrpHdr>
+            <MsgId>MSG-PACS009ADV-20260521-001-TRUNC</MsgId>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtTpInf><SvcLvl><Cd>ADV</Cd></SvcLvl></PmtTpInf>
+            <IntrBkSttlmAmt Ccy="EUR">100000.00</IntrBkSttlmAmt>
+        </CdtTrfTxInf>
+    </FICdtTrf>
+</Document>

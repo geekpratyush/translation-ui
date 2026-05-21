@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.027.001.10">
+    <ClmNonRct>
+        <Assgnmt>
+            <Id>ASSG-001-TRUNC</Id>
+            <Assgnr><Pty><Nm>Assignor Party</Nm></Pty></Assgnr>
+            <Assgne><Pty><Nm>Assignee Party</Nm></Pty></Assgne>
+            <CreDtTm>2026-05-21T15:00:00Z</CreDtTm>
+        </Assgnmt>
+        <Undrlyg>
+            <Initn>
+                <OrgnlInstrId>INSTR-001-TRUNC</OrgnlInstrId>
+            </Initn>
+        </Undrlyg>
+    </ClmNonRct>
+</Document>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.052.001.14">
+    <BkToCstmrAcctRpt>
+        <GrpHdr>
+            <MsgId>MSG-MT942-001</MsgId>
+            <CreDtTm>2026-05-21T20:38:19.585110751+05:30</CreDtTm>
+        </GrpHdr>
+        <Rpt>
+            <Id>MSG-MT942-001</Id>
+            <Acct>
+                <Id>
+                    <Othr>
+                        <Id>GB29NWBK60161331926819</Id>
+                    </Othr>
+                </Id>
+            </Acct>
+        </Rpt>
+    </BkToCstmrAcctRpt>
+</Document>

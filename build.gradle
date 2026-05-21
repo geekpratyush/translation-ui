@@ -1,0 +1,114 @@
+plugins {
+    id 'application'
+    id 'org.openjfx.javafxplugin' version '0.1.0'
+}
+
+repositories {
+    mavenCentral()
+}
+
+def targetJava = project.hasProperty('targetJava') ? project.getProperty('targetJava') : '21'
+
+java {
+    sourceCompatibility = targetJava
+    targetCompatibility = targetJava
+}
+
+javafx {
+    version = targetJava == '17' ? "17.0.10" : "21.0.2"
+    modules = [ 'javafx.controls', 'javafx.fxml', 'javafx.web' ]
+}
+
+dependencies {
+    // Saxon for high-fidelity XSLT 2.0 / 3.0 support (common in SWIFT MX transforms)
+    implementation 'net.sf.saxon:Saxon-HE:12.4'
+
+    // AtlantaFX for beautiful modern JavaFX themes (Primer, Nord, Dracula)
+    implementation 'io.github.mkpaz:atlantafx-base:2.0.1'
+
+    // RichTextFX for VS Code-like syntax highlighting editors
+    implementation 'org.fxmisc.richtext:richtextfx:0.11.2'
+
+    // Prowide Core for parsing SWIFT MT messages and generating XML representations
+    implementation 'com.prowidesoftware:pw-swift-core:SRU2025-10.3.14'
+
+    // --- Transformer Studio Engines ---
+
+    // Groovy for inline scripting (supports Java-style and Groovy syntax; replaces Joor)
+    implementation 'org.apache.groovy:groovy:4.0.21'
+    implementation 'org.apache.groovy:groovy-xml:4.0.21'
+    implementation 'org.apache.groovy:groovy-json:4.0.21'
+
+    // JSLT – JSON structural transformation (like XSLT but for JSON)
+    implementation 'com.schibsted.spt.data:jslt:0.1.14'
+    implementation 'com.fasterxml.jackson.core:jackson-databind:2.16.1'
+
+    // Freemarker – template engine; ideal for sanction message report generation
+    
+    // Jolt
+    implementation 'com.bazaarvoice.jolt:jolt-core:0.1.8'
+    implementation 'com.bazaarvoice.jolt:json-utils:0.1.8'
+
+    // JSONata
+    implementation 'com.ibm.jsonata4java:JSONata4Java:2.4.4'
+
+    // Velocity
+    implementation 'org.apache.velocity:velocity-engine-core:2.3'
+
+    // Mustache
+    implementation 'com.github.spullara.mustache.java:compiler:0.9.11'
+
+    // JOOR
+    implementation 'org.jooq:joor-java-8:0.9.14'
+    implementation 'org.freemarker:freemarker:2.3.33'
+}
+
+application {
+    mainClass = 'com.playground.Launcher'
+}
+
+jar {
+    archiveFileName = "devui-java${targetJava}.jar"
+    manifest {
+        attributes 'Main-Class': 'com.playground.Launcher'
+    }
+    from {
+        configurations.runtimeClasspath.collect { it.isDirectory() ? it : zipTree(it) }
+    }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    exclude 'META-INF/*.RSA', 'META-INF/*.SF', 'META-INF/*.DSA'
+
+    doLast {
+        def jarFile = file("$buildDir/libs/${archiveFileName.get()}")
+        def tmpFile = file("$buildDir/libs/devui.tmp")
+        
+        tmpFile.withOutputStream { out ->
+            out << "#!/usr/bin/env bash\nexec java -jar \"\$0\" \"\$@\"\n\n"
+            jarFile.withInputStream { inStream ->
+                out << inStream
+            }
+        }
+        jarFile.delete()
+        tmpFile.renameTo(jarFile)
+        jarFile.setExecutable(true, false)
+    }
+}
+
+tasks.withType(JavaCompile) {
+    options.encoding = 'UTF-8'
+}
+
+// Ensure resources are copied correctly
+sourceSets {
+    main {
+        resources {
+            srcDirs = ['src/main/resources']
+        }
+    }
+}
+
+task testAll(type: JavaExec) {
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = System.getProperty('mainClass', 'com.playground.TestAllEngines')
+}
+

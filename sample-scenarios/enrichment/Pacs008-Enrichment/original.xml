@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08">
+  <FIToFICstmrCdtTrf>
+    <GrpHdr>
+      <MsgId>PACS-ORIG-889900</MsgId>
+      <CreDtTm>2026-05-21T08:00:00Z</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+    </GrpHdr>
+    <CdtTrfTxInf>
+      <PmtId>
+        <EndToEndId>E2E-ENRICH-8899</EndToEndId>
+        <UETR>a1b2c3d4-e5f6-7a8b-9c0d-1e2f3a4b5c6d</UETR>
+      </PmtId>
+      <IntrBkSttlmAmt Ccy="EUR">45000.00</IntrBkSttlmAmt>
+      <Dbtr>
+        <Nm>ACME MANUFACTURING</Nm>
+        <PstlAdr>
+          <StrtNm>Industriestrasse</StrtNm>
+          <BldgNb>42</BldgNb>
+          <PstCd>8000</PstCd>
+          <TwnNm>Munich</TwnNm>
+          <Ctry>DE</Ctry>
+        </PstlAdr>
+      </Dbtr>
+      <DbtrAcct>
+        <Id><IBAN>DE89370400440532013000</IBAN></Id>
+      </DbtrAcct>
+      <DbtrAgt>
+        <FinInstnId><BICFI>DEUTDEDDFXX</BICFI></FinInstnId>
+      </DbtrAgt>
+      <CdtrAgt>
+        <FinInstnId><BICFI>BARCGB22XXX</BICFI></FinInstnId>
+      </CdtrAgt>
+      <Cdtr>
+        <Nm>VELOCITY SUPPLIERS</Nm>
+        <PstlAdr>
+          <StrtNm>High Street</StrtNm>
+          <BldgNb>105</BldgNb>
+          <PstCd>EC1A 1BB</PstCd>
+          <TwnNm>London</TwnNm>
+          <Ctry>GB</Ctry>
+        </PstlAdr>
+      </Cdtr>
+      <CdtrAcct>
+        <Id><IBAN>GB29BARC20201599887766</IBAN></Id>
+      </CdtrAcct>
+      <RmtInf>
+        <Ustrd>INVOICE-8899 DEBT CLEARANCE</Ustrd>
+      </RmtInf>
+    </CdtTrfTxInf>
+  </FIToFICstmrCdtTrf>
+</Document>

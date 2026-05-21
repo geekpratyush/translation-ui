@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.050.001.07">
+    <LqdtyCdtTrf>
+        <MsgHdr>
+            <MsgId>MSG-MT202-LIQ-001</MsgId>
+        </MsgHdr>
+        <LqdtyCdtTrf>
+            <LqdtyTrfId>
+                <InstrId>MSG-MT202-LIQ-001</InstrId>
+                <EndToEndId>INSTR-LIQ-001</EndToEndId>
+            </LqdtyTrfId>
+            <TrfdAmt>
+                <AmtWthtCcy>500000.00</AmtWthtCcy>
+            </TrfdAmt>
+        </LqdtyCdtTrf>
+    </LqdtyCdtTrf>
+</Document>

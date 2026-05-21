@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<file-format>
+    <column name="firstName" length="10"/>
+    <column name="lastName" length="10"/>
+    <column name="age" length="3"/>
+</file-format>

@@ -1,0 +1,7 @@
+{
+  "transaction_id" : .id,
+  "from" : .sender,
+  "to" : .receiver,
+  "amount" : .value,
+  "status" : "PROCESSED"
+}

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.008.001.12">
+    <CstmrDrctDbtInitn>
+        <GrpHdr>
+            <MsgId>MSG-MT104-DD-001</MsgId>
+            <CreDtTm>2026-05-21T20:48:11.724575695+05:30</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <InitgPty>
+                <Nm>UTILITY PROVIDER LTD</Nm>
+            </InitgPty>
+        </GrpHdr>
+        <PmtInf>
+            <PmtInfId>MSG-MT104-DD-001</PmtInfId>
+            <PmtMtd>DD</PmtMtd>
+            <NbOfTxs>1</NbOfTxs>
+            <ReqdColltnDt>2026-06-01</ReqdColltnDt>
+            <Cdtr>
+                <Nm>UTILITY PROVIDER LTD</Nm>
+            </Cdtr>
+            <CdtrAcct>
+                <Id>
+                    <Othr>
+                        <Id>NOTPROVIDED</Id>
+                    </Othr>
+                </Id>
+            </CdtrAcct>
+            <CdtrAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </CdtrAgt>
+            <DrctDbtTxInf>
+                <PmtId>
+                    <InstrId>MSG-MT104-DD-001</InstrId>
+                    <EndToEndId>NOTPROVIDED</EndToEndId>
+                </PmtId>
+                <InstdAmt Ccy="GBP">150.00</InstdAmt>
+                <DrctDbtTx>
+                    <MndtRltdInf>
+                        <MndtId>MANDATE-NOT-FOUND</MndtId>
+                    </MndtRltdInf>
+                </DrctDbtTx>
+                <DbtrAgt>
+                    <FinInstnId>
+                        <BICFI>BANKUS33XXX</BICFI>
+                    </FinInstnId>
+                </DbtrAgt>
+                <Dbtr>
+                    <Nm>Unknown Debtor</Nm>
+                </Dbtr>
+                <DbtrAcct>
+                    <Id>
+                        <Othr>
+                            <Id>NOTPROVIDED</Id>
+                        </Othr>
+                    </Id>
+                </DbtrAcct>
+            </DrctDbtTxInf>
+        </PmtInf>
+    </CstmrDrctDbtInitn>
+</Document>

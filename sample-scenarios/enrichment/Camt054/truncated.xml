@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.054.001.14">
+    <BkToCstmrDbtCdtNtfctn>
+        <GrpHdr>
+            <MsgId>MSG-MT910-001</MsgId>
+            <CreDtTm>2026-05-21T20:40:25.238211165+05:30</CreDtTm>
+        </GrpHdr>
+        <Ntfctn>
+            <Id>MSG-MT910-001</Id>
+            <Acct>
+                <Id>
+                    <Othr>
+                        <Id>GB29NWBK60161331926819</Id>
+                    </Othr>
+                </Id>
+            </Acct>
+            <Ntry>
+                <Amt Ccy="GBP">100.00</Amt>
+                <CdtDbtInd>CRDT</CdtDbtInd>
+                <Sts>
+                    <Cd>BOOK</Cd>
+                </Sts>
+                <BkTxCd>
+                    <Domn>
+                        <Cd>PMNT</Cd>
+                        <Fmly>
+                            <Cd>ICDT</Cd>
+                            <SubFmlyCd>OTHR</SubFmlyCd>
+                        </Fmly>
+                    </Domn>
+                </BkTxCd>
+                <NtryDtls>
+                    <TxDtls>
+                        <Refs>
+                            <EndToEndId>E2E-NTF-001</EndToEndId>
+                        </Refs>
+                    </TxDtls>
+                </NtryDtls>
+            </Ntry>
+        </Ntfctn>
+    </BkToCstmrDbtCdtNtfctn>
+</Document>

@@ -1,0 +1,5 @@
+{
+  "name": firstName & " " & lastName,
+  "city": address.city,
+  "homePhone": phoneNumbers[type='home'].number
+}

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.004.001.15">
+    <PmtRtr>
+        <GrpHdr>
+            <MsgId>MSG-pacs004-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T11:00:00.000</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>INDA</SttlmMtd>
+            </SttlmInf>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>BANKFRPPXXX</BICFI>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <TxInf>
+            <RtrId>RTR-20260521-001</RtrId>
+            <OrgnlInstrId>INSTR-20260521-001</OrgnlInstrId>
+            <OrgnlEndToEndId>E2E-ABC-123456789</OrgnlEndToEndId>
+            <OrgnlTxId>TX-20260521-001</OrgnlTxId>
+            <RtrdIntrBkSttlmAmt Ccy="EUR">150000.00</RtrdIntrBkSttlmAmt>
+            <RtrRsnInf>
+                <Rsn>
+                    <Cd>AC04</Cd>
+                </Rsn>
+                <AddtlInf>Account closed</AddtlInf>
+            </RtrRsnInf>
+            <OrgnlTxRef>
+                <IntrBkSttlmAmt Ccy="EUR">150000.00</IntrBkSttlmAmt>
+                <IntrBkSttlmDt>2026-05-21</IntrBkSttlmDt>
+            </OrgnlTxRef>
+        </TxInf>
+    </PmtRtr>
+</Document>

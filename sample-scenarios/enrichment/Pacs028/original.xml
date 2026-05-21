@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.028.001.07">
+    <FIToFIPmtStsReq>
+        <GrpHdr>
+            <MsgId>MSG-pacs028-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T15:00:00.000</CreDtTm>
+            <InstgAgt>
+                <FinInstnId>
+                    <BICFI>BANKGB2LXXX</BICFI>
+                </FinInstnId>
+            </InstgAgt>
+            <InstdAgt>
+                <FinInstnId>
+                    <BICFI>BANKFRPPXXX</BICFI>
+                </FinInstnId>
+            </InstdAgt>
+        </GrpHdr>
+        <TxInf>
+            <StsReqId>REQ-pacs028-001</StsReqId>
+            <OrgnlTxId>TX-pacs008-001</OrgnlTxId>
+        </TxInf>
+    </FIToFIPmtStsReq>
+</Document>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.009.001.13">
+    <FICdtTrf>
+        <GrpHdr>
+            <MsgId>MSG-pacs009COV-20260521-001</MsgId>
+            <CreDtTm>2026-05-21T16:00:00.000</CreDtTm>
+            <NbOfTxs>1</NbOfTxs>
+            <SttlmInf>
+                <SttlmMtd>COVE</SttlmMtd>
+            </SttlmInf>
+            <InstgAgt><FinInstnId><BICFI>BANKGB2LXXX</BICFI></FinInstnId></InstgAgt>
+            <InstdAgt><FinInstnId><BICFI>BANKFRPPXXX</BICFI></FinInstnId></InstdAgt>
+        </GrpHdr>
+        <CdtTrfTxInf>
+            <PmtId>
+                <InstrId>INSTR-pacs009COV-001</InstrId>
+                <EndToEndId>E2E-pacs009COV-001</EndToEndId>
+                <TxId>TX-pacs009COV-001</TxId>
+            </PmtId>
+            <PmtTpInf><SvcLvl><Cd>COV</Cd></SvcLvl></PmtTpInf>
+            <IntrBkSttlmAmt Ccy="EUR">750000.00</IntrBkSttlmAmt>
+            <IntrBkSttlmDt>2026-05-21</IntrBkSttlmDt>
+            <InstgAgt><FinInstnId><BICFI>BANKGB2LXXX</BICFI></FinInstnId></InstgAgt>
+            <InstdAgt><FinInstnId><BICFI>BANKFRPPXXX</BICFI></FinInstnId></InstdAgt>
+            <Dbtr><FinInstnId><BICFI>BANKGB2LXXX</BICFI></FinInstnId></Dbtr>
+            <Cdtr><FinInstnId><BICFI>BANKFRPPXXX</BICFI></FinInstnId></Cdtr>
+        </CdtTrfTxInf>
+    </FICdtTrf>
+</Document>
